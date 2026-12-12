@@ -1,0 +1,10 @@
+name: sh-swmm73796e
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh check.sh
+# 7axz-616d
+# v4cr82
